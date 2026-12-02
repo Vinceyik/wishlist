@@ -1,35 +1,5 @@
 [
  {
-  "id": "wd9xankm",
-  "category": "other",
-  "brand": "TEST",
-  "name": "Delete Me",
-  "specs": [
-   "x"
-  ],
-  "price": {
-   "currency": "HKD",
-   "amount": 100,
-   "target": null,
-   "source": {
-    "kind": "manual"
-   },
-   "updatedAt": "2026-12-02T17:47:05.823Z"
-  },
-  "history": [
-   {
-    "date": "2026-12-02",
-    "amount": 100,
-    "currency": "HKD",
-    "source": "manual"
-   }
-  ],
-  "status": "watching",
-  "alertEligible": true,
-  "createdAt": "2026-12-02T17:47:05.823Z",
-  "updatedAt": "2026-12-02T17:47:05.823Z"
- },
- {
   "id": "tom-wood-ada-bracelet-super",
   "category": "jewellery",
   "brand": "Tom Wood",
