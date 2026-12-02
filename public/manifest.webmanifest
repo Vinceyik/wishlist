@@ -1,0 +1,12 @@
+{
+  "name": "想買清單",
+  "short_name": "想買",
+  "description": "我感興趣的東西、價錢走勢、減價提醒",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#faf8f4",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

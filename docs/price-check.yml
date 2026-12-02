@@ -1,0 +1,41 @@
+# 將此檔內容貼到 .github/workflows/prices.yml（GitHub 網頁 Add file 即可）
+name: price check
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 08:17 HKT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check prices
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: npm run check
+
+      - name: Commit
+        run: |
+          if git diff --quiet data/items.json; then
+            echo "no change"
+            exit 0
+          fi
+          git config user.name "wishlist-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/items.json
+          git commit -m "prices: $(date -u +%Y-%m-%d)"
+          git push

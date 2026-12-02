@@ -1,0 +1,2355 @@
+[
+ {
+  "id": "tom-wood-ada-bracelet-super",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Ada Bracelet Super Slim",
+  "nameZh": "超細橢圓鏈",
+  "url": "https://www.tomwoodproject.com/products/ada-bracelet-super-slim",
+  "image": "tom-wood-ada-bracelet-super.jpg",
+  "specs": [
+   "2.15mm",
+   "6.5 / 7.0 / 7.7\"",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": 2.15,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 229,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "ada-bracelet-super-slim"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 229,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "極致纖細貼腕不壓身高，最適合緊貼周生生 18K 玫瑰金細鏈做冷暖混搭。\n★ 170cm 疊戴首選",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-curb-bracelet-m",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Curb Bracelet M",
+  "nameZh": "扁平古巴鏈",
+  "url": "https://www.tomwoodproject.com/products/curb-bracelet-m",
+  "image": "tom-wood-curb-bracelet-m.jpg",
+  "specs": [
+   "約 2.9mm",
+   "6.5 / 7.0 / 7.7\"",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": 2.9,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 319,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "curb-bracelet-m"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 319,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "扁平切面服貼皮膚，既有男裝骨架份量又不厚重，單戴與疊戴皆宜。\n★ 黃金男裝比例",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-arlo-bracelet-mediu",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Arlo Bracelet Medium",
+  "nameZh": "鑽石切割古巴鏈",
+  "url": "https://www.tomwoodproject.com/products/arlo-bracelet-medium",
+  "image": "tom-wood-arlo-bracelet-mediu.jpg",
+  "specs": [
+   "修長鑽石切割",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 269,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "arlo-bracelet-medium"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 269,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "鏈節較長且切面細膩，視覺上能延伸手腕線條，適合斯文都會風格。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-venetian-bracelet-s",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Venetian Bracelet Single M",
+  "nameZh": "威尼斯方盒鏈",
+  "url": "https://www.miansai.com/products/annex-venetian-chain-bracelet-sterling-silver-polished-silver",
+  "image": "tom-wood-venetian-bracelet-s.jpg",
+  "specs": [
+   "3.2mm",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": 3.2,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": false,
+  "note": "四面立體方盒結構極具現代感，配細身 18K 玫瑰金手鍊可形成「一硬一軟」對比。\n★ 結構主軸\n※ Tom Wood 已停售，圖為 Miansai 同類威尼斯鏈",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-lee-bracelet-thick",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Lee Bracelet Thick",
+  "nameZh": "圓角方形鏈",
+  "url": "https://www.tomwoodproject.com/products/lee-bracelet-thick",
+  "image": "tom-wood-lee-bracelet-thick.jpg",
+  "specs": [
+   "約 3.42mm",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": 3.42,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 349,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "lee-bracelet-thick"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 349,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "圓角方環比傳統古巴鏈更低調現代；務必確認 7.0\" 貼腕程度（7.7\" 對 170cm 偏長）。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-rope-bracelet",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Rope Bracelet",
+  "nameZh": "雙股扭繩鏈",
+  "url": "https://www.tomwoodproject.com/products/rope-bracelet",
+  "image": "tom-wood-rope-bracelet.jpg",
+  "specs": [
+   "緊密扭繩",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 319,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "rope-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 319,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "扭繩紋理散射光線、減少整片鏡面高光，與光滑細金鏈疊戴層次分明。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-cable-bracelet",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Cable Bracelet",
+  "nameZh": "O 字環扣鏈",
+  "url": "https://www.tomwoodproject.com/products/cable-bracelet",
+  "image": "tom-wood-cable-bracelet.jpg",
+  "specs": [
+   "圓潤環扣",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 369,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "cable-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 369,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "最純粹經典的 O 字環扣，線條乾淨不搶戲；連卡佛常設現貨，適合試測手腕圍度。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-duo-rue-bracelet",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Duo Rue Bracelet",
+  "nameZh": "雙粗細拼接",
+  "url": "https://www.tomwoodproject.com/products/rue-bracelet-duo",
+  "image": "tom-wood-duo-rue-bracelet.jpg",
+  "specs": [
+   "雙種鏈節",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 369,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "rue-bracelet-duo"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 369,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "左右兩半不同粗幼鏈節拼接，單戴一條就有「一粗一細」的混搭視覺。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-spike-bracelet",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Spike Bracelet",
+  "nameZh": "魚骨編織鏈",
+  "url": "https://www.tomwoodproject.com/products/spike-bracelet",
+  "image": "tom-wood-spike-bracelet.jpg",
+  "specs": [
+   "細密編織",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 299,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "spike-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 299,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "鏈身柔韌貼服皮膚，反光細碎柔和，適合極度斯文的日常辦公穿搭。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-box-bracelet-large",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Box Bracelet Large",
+  "nameZh": "厚實方盒鏈",
+  "url": "https://www.tomwoodproject.com/products/box-bracelet",
+  "image": "tom-wood-box-bracelet-large.jpg",
+  "specs": [
+   "4.75mm",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": 4.75,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 309,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "box-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 309,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "寬度接近 5mm，對 170cm 存在感較強，建議門市試戴確認手腕骨架能駕馭。\n⚠ 寬版比例提醒",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-curb-bracelet-l",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Curb Bracelet L",
+  "nameZh": "加厚寬版古巴鏈",
+  "url": "https://www.tomwoodproject.com/products/curb-bracelet-m",
+  "image": "tom-wood-curb-bracelet-l.jpg",
+  "specs": [
+   "超過 5mm",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": 5,
+   "lengthIn": 7,
+   "finish": "polished",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": false,
+  "note": "份量偏重、銀面反光面積大，不建議與細玫瑰金手鍊疊戴，較適合單獨佩戴。\n⚠ 寬版比例提醒\n※ 官網已無此款，圖為現行 Curb M 作比例參考",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-dean-bracelet",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Dean Bracelet",
+  "nameZh": "六節漸變鏈",
+  "url": "https://www.tomwoodproject.com/products/dean-bracelet",
+  "image": "tom-wood-dean-bracelet.jpg",
+  "specs": [
+   "中央漸粗",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 519,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "dean-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 519,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "中央略粗而兩側收細，既有設計辨識度又兼顧扣環舒適度，適合為素色上衣加重點。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-id-bracelet",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "ID Bracelet",
+  "nameZh": "光面弧形銀牌",
+  "url": "https://www.tomwoodproject.com/products/id-bracelet",
+  "image": "tom-wood-id-bracelet.jpg",
+  "specs": [
+   "牌面＋古巴鏈",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "polished",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 529,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "id-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 529,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "牌面無字，線條俐落具工業極簡感；亮面銀牌面積較大，疊戴細金鏈時會較搶鏡。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-jax-bracelet",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Jax Bracelet",
+  "nameZh": "寬版圓角方盒鏈",
+  "url": "https://www.tomwoodproject.com/products/jax-bracelet",
+  "image": "tom-wood-jax-bracelet.jpg",
+  "specs": [
+   "寬版量感",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 529,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "jax-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 529,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "輪廓厚實硬朗，偏中性前衛；170cm 試戴時需留意袖口活動空間。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-ada-chain-super-sli",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Ada Chain Super Slim 20.5\"",
+  "nameZh": "超細素銀項鍊",
+  "url": "https://www.tomwoodproject.com/products/ada-chain-super-slim",
+  "image": "tom-wood-ada-chain-super-sli.jpg",
+  "specs": [
+   "2.15mm",
+   "20.5\" 約 52cm",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": 2.15,
+   "lengthIn": 20.5,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "20.5\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 359,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "ada-chain-super-slim"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 359,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "20.5 吋在 170cm 身高落在鎖骨下方約 4–5cm，適合配圓領 T 恤或衛衣。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-ada-chain-slim",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Ada Chain Slim",
+  "nameZh": "細身素鏈．彈簧扣",
+  "url": "https://www.tomwoodproject.com/products/ada-chain-slim",
+  "image": "tom-wood-ada-chain-slim.jpg",
+  "specs": [
+   "細身",
+   "18 / 20.5\"",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 20.5,
+   "finish": "oxidised",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "20.5\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 439,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "ada-chain-slim"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 439,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "比 Super Slim 略具存在感但依然低調，白銠鍍層可長效防止汗水氧化發黑。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-billie-chain",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Billie Chain",
+  "nameZh": "方形鏈節項鍊",
+  "url": "https://www.tomwoodproject.com/products/billie-chain",
+  "image": "tom-wood-billie-chain.jpg",
+  "specs": [
+   "方形鏈節",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 20.5,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "20.5\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 419,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "billie-chain"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 419,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "方形切面令光澤更俐落硬朗，比傳統圓鏈更具現代感，配長袖針織或素色衛衣突出。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-mini-signet-oval-ri",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Mini Signet Oval Ring",
+  "nameZh": "迷你橢圓印章戒",
+  "url": "https://www.tomwoodproject.com/products/joe-ring",
+  "image": "tom-wood-mini-signet-oval-ri.jpg",
+  "specs": [
+   "Mini 縮小版",
+   "橢圓戒面",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "M",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": false,
+  "note": "常規印章戒面（16.5mm）對 170cm 骨架偏大，Mini 比例精巧不壓手指，尾指或無名指皆宜。\n★ 170cm 戒指首選\n※ Mini Signet Oval 官網已下架，圖為現行 Joe Ring 近似款",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-mario-ring",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Mario Ring",
+  "nameZh": "窄長矩形．拉長石",
+  "url": "https://www.tomwoodproject.com/products/mario-ring-larvikite",
+  "image": "tom-wood-mario-ring.jpg",
+  "specs": [
+   "窄長戒面",
+   "灰藍拉長石",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "M",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 419,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "mario-ring-larvikite"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 419,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "窄版戒圈修長俐落，深灰藍天然石面能中和冷銀高光對偏黃膚色的反差。\n★ 偏黃白肌推薦",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-kay-ring",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Kay Ring",
+  "nameZh": "霧面拉絲矩形戒",
+  "url": "https://www.tomwoodproject.com/products/kay-ring",
+  "image": "tom-wood-kay-ring.jpg",
+  "specs": [
+   "中等比例",
+   "霧面拉絲",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "M",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 379,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "kay-ring"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 379,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "霧面拉絲大幅減少反光與指紋刮痕，比例介乎 Mini 與標準款之間，建議食指或中指試戴。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "tom-wood-dean-ring",
+  "category": "jewellery",
+  "brand": "Tom Wood",
+  "name": "Dean Ring",
+  "nameZh": "五節鏈環戒面",
+  "url": "https://www.tomwoodproject.com/products/dean-ring",
+  "image": "tom-wood-dean-ring.jpg",
+  "specs": [
+   "五節古巴鏈",
+   "活動鏈環",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "polished",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "M",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 509,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.tomwoodproject.com",
+    "handle": "dean-ring"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 509,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "比光面素圈戒更有設計巧思，中央活動鏈環低調精緻，可與古巴鏈手鍊上下呼應。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-arbor-cuff-bracelet",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "Arbor Cuff Bracelet",
+  "nameZh": "極簡幾何開口手鐲",
+  "url": "https://www.miansai.com/products/arbor-cuff-sterling-silver",
+  "image": "miansai-arbor-cuff-bracelet.jpg",
+  "specs": [
+   "開口手鐲",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": null,
+  "price": {
+   "currency": "USD",
+   "amount": 195,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "arbor-cuff-sterling-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 195,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "硬身線條乾淨俐落，與柔軟的 18K 玫瑰金細鏈並排疊戴完全不會互相纏繞。\n★ 手腕混搭主軸",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-men-s-label-cuff-mat",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "Men's Label Cuff Matte",
+  "nameZh": "全霧面拉絲手鐲",
+  "url": "https://www.miansai.com/products/singular-cuff-matte-silver",
+  "image": "miansai-men-s-label-cuff-mat.jpg",
+  "specs": [
+   "霧面拉絲",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": null,
+  "price": {
+   "currency": "USD",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": false,
+  "note": "霧面拉絲大幅降低冷銀鏡面反光，視覺溫潤高級，極度襯托亞洲偏白偏黃膚色。\n★ 偏黃白肌優選\n※ Label Cuff 官網已下架，圖為現行 Singular 霧面手鐲",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-2-4mm-rope-chain-bra",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "2.4mm Rope Chain Bracelet",
+  "nameZh": "纖細扭繩鏈",
+  "url": "https://www.miansai.com/products/2-4mm-rope-chain-bracelet-sterling-silver",
+  "image": "miansai-2-4mm-rope-chain-bra.jpg",
+  "specs": [
+   "2.4mm",
+   "扭繩結構",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": 2.4,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 135,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "2-4mm-rope-chain-bracelet-sterling-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 135,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "粗幼度恰好落在 170cm 黃金區間，可單戴，也適合夾在硬手鐲與細金鏈之間增加層次。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-3mm-matte-id-chain-b",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "3mm Matte ID Chain Bracelet",
+  "nameZh": "霧面弧形銀牌",
+  "url": "https://www.miansai.com/products/id-chain-bracelet-matte-sterling-silver",
+  "image": "miansai-3mm-matte-id-chain-b.jpg",
+  "specs": [
+   "3mm",
+   "霧面拉絲",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": 3,
+   "lengthIn": 7,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 175,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "id-chain-bracelet-matte-sterling-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 175,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "比 Tom Wood ID 更窄薄且全霧面，反光極低、貼合手腕弧度，非常低調。\n★ 偏黃白肌優選",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-4mm-cuban-chain-brac",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "4mm Cuban Chain Bracelet",
+  "nameZh": "扁平古巴鏈",
+  "url": "https://www.miansai.com/products/4mm-cuban-chain-bracelet-sterling-silver",
+  "image": "miansai-4mm-cuban-chain-brac.jpg",
+  "specs": [
+   "4mm",
+   "7.25\" 約 18.4cm",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": 4,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 195,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "4mm-cuban-chain-bracelet-sterling-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 195,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "鏈節打磨扁平，屬 170cm 骨架能駕馭的古巴鏈寬度上限。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-rio-chain-necklace",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "Rio Chain Necklace",
+  "nameZh": "鑽石切割橢圓鏈",
+  "url": "https://www.miansai.com/products/rio-chain-necklace-sterling-silver-polished-silver",
+  "image": "miansai-rio-chain-necklace.jpg",
+  "specs": [
+   "扁平橢圓環",
+   "航海扣",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 20.5,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "20.5\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 205,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "rio-chain-necklace-sterling-silver-polished-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 205,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "垂墜感自然流暢、不易翻轉，單戴一條即可為素色圓領或開襟襯衫增加精緻細節。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-2-4mm-rope-chain-nec",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "2.4mm Rope Chain Necklace",
+  "nameZh": "扭繩紋理項鍊",
+  "url": "https://www.miansai.com/products/2-4mm-rope-chain-necklace-sterling-silver",
+  "image": "miansai-2-4mm-rope-chain-nec.jpg",
+  "specs": [
+   "2.4mm",
+   "扭繩結構",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": 2.4,
+   "lengthIn": 20.5,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "20.5\"",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 185,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "2-4mm-rope-chain-necklace-sterling-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 185,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "質感紮實卻不顯厚重，扭繩切面在光線下呈細膩微閃，可與同系列手鍊配成一套。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-arden-ring",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "Arden Ring",
+  "nameZh": "1.6mm 超薄平戒面",
+  "url": "https://www.miansai.com/products/arden-ring-sterling-silver",
+  "image": "miansai-arden-ring.jpg",
+  "specs": [
+   "戒身 1.6mm",
+   "圓角矩形",
+   "925 銀鍍銠"
+  ],
+  "attrs": {
+   "widthMm": 1.6,
+   "lengthIn": null,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "M",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 185,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "arden-ring-sterling-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 185,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "1.6mm 極薄戒身完全不影響手指合攏與打字，適合初次嘗試戒指的極簡主義者。\n★ 日常無感入門",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-hex-matte-ring",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "Hex Matte Ring",
+  "nameZh": "霧面六角切面",
+  "url": "https://www.miansai.com/products/hex-ring-sterling-silver",
+  "image": "miansai-hex-matte-ring.jpg",
+  "specs": [
+   "六角切面",
+   "霧面",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "M",
+   "available": false
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 175,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "hex-ring-sterling-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 175,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "霧面處理消除冷銀高光反差，六角幾何俐落克制，長期佩戴極耐刮。\n★ 偏黃白肌優選",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "miansai-thin-geo-diamond-rin",
+  "category": "jewellery",
+  "brand": "Miansai",
+  "name": "Thin Geo Diamond Ring",
+  "nameZh": "霧面幾何．單鑽",
+  "url": "https://www.miansai.com/products/thin-geo-ring-wdiamond-sterling-silver",
+  "image": "miansai-thin-geo-diamond-rin.jpg",
+  "specs": [
+   "霧面戒面",
+   "平鑲小鑽",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "M",
+   "available": true
+  },
+  "price": {
+   "currency": "USD",
+   "amount": 185,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.miansai.com",
+    "handle": "thin-geo-ring-wdiamond-sterling-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 185,
+    "currency": "USD",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "低調霧面銀面角落點綴一顆極小平鑲鑽，近看有亮點但遠看依然極簡內斂。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "le-gramme-bracelet-ruban-le",
+  "category": "jewellery",
+  "brand": "Le Gramme",
+  "name": "Bracelet Ruban Le 7g",
+  "nameZh": "扁平拉絲開口手鐲",
+  "url": "https://legramme.com/products/bracelet_7g_argent-925_brosse_lisse_ruban",
+  "image": "le-gramme-bracelet-ruban-le.jpg",
+  "specs": [
+   "7g",
+   "S 碼 17cm",
+   "霧面 925 銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": null,
+  "price": {
+   "currency": "EUR",
+   "amount": 350,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://legramme.com",
+    "handle": "bracelet_7g_argent-925_brosse_lisse_ruban"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 350,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "法國精細拉絲霧面光澤極高級、完全不顯皮膚偏黃，S 碼 17cm 貼合 170cm 手腕。\n★ 偏黃白肌＋170cm 頂級之選",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "le-gramme-bracelet-jonc-le-7",
+  "category": "jewellery",
+  "brand": "Le Gramme",
+  "name": "Bracelet Jonc Le 7g",
+  "nameZh": "圓潤管狀開口手鐲",
+  "url": "https://legramme.com/products/bracelet_7g_argent-925_brosse_lisse_jonc",
+  "image": "le-gramme-bracelet-jonc-le-7.jpg",
+  "specs": [
+   "7g",
+   "S 碼",
+   "霧面 925 銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": null,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": null,
+  "price": {
+   "currency": "EUR",
+   "amount": 400,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://legramme.com",
+    "handle": "bracelet_7g_argent-925_brosse_lisse_jonc"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 400,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "比 Ruban 扁平款更圓潤立體，霧面銀質感柔和，緊貼 18K 玫瑰金細手鍊疊戴效果極佳。\n★ 金銀疊戴絕配",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "le-gramme-7g-bracelet-polish",
+  "category": "jewellery",
+  "brand": "Le Gramme",
+  "name": "7g Bracelet Polished",
+  "nameZh": "3mm 拋光極簡手鐲",
+  "url": "https://legramme.com/products/bracelet_7g_argent-925_poli_lisse_jonc",
+  "image": "le-gramme-7g-bracelet-polish.jpg",
+  "specs": [
+   "寬 3mm",
+   "7g",
+   "拋光 925 銀"
+  ],
+  "attrs": {
+   "widthMm": 3,
+   "lengthIn": null,
+   "finish": "polished",
+   "material": "925 silver"
+  },
+  "variant": null,
+  "price": {
+   "currency": "EUR",
+   "amount": 400,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://legramme.com",
+    "handle": "bracelet_7g_argent-925_poli_lisse_jonc"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 400,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "3mm 纖細弧形線條俐落純粹，內側低調刻有克重標記，與細金鏈或機械腕錶並排都協調。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "le-gramme-cable-le-9g",
+  "category": "jewellery",
+  "brand": "Le Gramme",
+  "name": "Cable Le 9g",
+  "nameZh": "纜繩鏈．旋轉鎖扣",
+  "url": "https://legramme.com/products/bracelet_9g_argent-925_brosse_lisse_cable",
+  "image": "le-gramme-cable-le-9g.jpg",
+  "specs": [
+   "9g（原 11g）",
+   "纜繩鏈節",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 500,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://legramme.com",
+    "handle": "bracelet_9g_argent-925_brosse_lisse_cable"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 500,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "標誌性圓柱旋轉扣既安全又具工業美感，9g 份量紮實，手感遠勝一般輕飄銀鏈。\n※ 銀版現行重量為 9g；11g 僅見於黃金版",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "le-gramme-cordon-le-3g",
+  "category": "jewellery",
+  "brand": "Le Gramme",
+  "name": "Cordon Le 3g",
+  "nameZh": "黑色編織繩＋純銀珠扣",
+  "url": "https://legramme.com/products/cordon_3g_argent-925_poli_lisse_entrelacs-noir",
+  "image": "le-gramme-cordon-le-3g.jpg",
+  "specs": [
+   "3g 銀珠扣",
+   "編織繩",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 220,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://legramme.com",
+    "handle": "cordon_3g_argent-925_poli_lisse_entrelacs-noir"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 220,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "金屬量極少、佩戴零負擔；黑繩把銀扣襯得更亮，週末休閒或與霧面手鐲混搭都好看。\n※ 原清單為 5g Gordon；現行銀版繩款為 3g，扣為圓珠而非圓柱",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "serge-denimes-box-chain-brac",
+  "category": "jewellery",
+  "brand": "Serge DeNimes",
+  "name": "Box Chain Bracelet Essentials",
+  "nameZh": "2mm 方盒鏈",
+  "url": "https://www.sergedenimes.com/products/silver-box-chain-bracelet",
+  "image": "serge-denimes-box-chain-brac.jpg",
+  "specs": [
+   "2mm",
+   "17–20cm 可調",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": 2,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 110,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.sergedenimes.com",
+    "handle": "silver-box-chain-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 110,
+    "currency": "GBP",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "免改短即可扣在 7.0\"（約 18cm）黃金位置，2mm 方盒線條俐落，疊戴細金鏈極協調。\n★ 高性價比精準尺碼",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "serge-denimes-silver-reactio",
+  "category": "jewellery",
+  "brand": "Serge DeNimes",
+  "name": "Silver Reaction Bracelet",
+  "nameZh": "復古氧化矩形鏈",
+  "url": "https://www.sergedenimes.com/products/silver-reaction-bracelet",
+  "image": "serge-denimes-silver-reactio.jpg",
+  "specs": [
+   "氧化做舊",
+   "17–20cm 可調",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "oxidised",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 210,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.sergedenimes.com",
+    "handle": "silver-reaction-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 210,
+    "currency": "GBP",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "微氧化做舊銀色溫潤深邃、無刺眼高光，對偏白偏黃膚色非常友好且具質感層次。\n★ 偏黃白肌優選",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "serge-denimes-maille-bracele",
+  "category": "jewellery",
+  "brand": "Serge DeNimes",
+  "name": "Maille Bracelet Core",
+  "nameZh": "4mm 雙環鎖子甲",
+  "url": "https://www.sergedenimes.com/products/silver-maille-bracelet",
+  "image": "serge-denimes-maille-bracele.jpg",
+  "specs": [
+   "4mm",
+   "17–20cm 可調",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": 4,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 120,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.sergedenimes.com",
+    "handle": "silver-maille-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 120,
+    "currency": "GBP",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "細密雙環交織極柔韌服貼，4mm 份量適中，可自由調節至 7.0\" 完美貼腕。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "serge-denimes-6mm-curb-brace",
+  "category": "jewellery",
+  "brand": "Serge DeNimes",
+  "name": "6mm Curb Bracelet",
+  "nameZh": "復古氧化寬版古巴鏈",
+  "url": "https://www.sergedenimes.com/products/silver-curb-6mm-bracelet",
+  "image": "serge-denimes-6mm-curb-brace.jpg",
+  "specs": [
+   "6mm",
+   "17–20cm 可調",
+   "氧化 925 銀"
+  ],
+  "attrs": {
+   "widthMm": 6,
+   "lengthIn": 7,
+   "finish": "oxidised",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 305,
+   "target": null,
+   "source": {
+    "kind": "shopify",
+    "base": "https://www.sergedenimes.com",
+    "handle": "silver-curb-6mm-bracelet"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 305,
+    "currency": "GBP",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "雖可調長度，但 6mm 寬度對 170cm 偏粗獷，較適合單獨搭配休閒衛衣。\n⚠ 寬版比例提醒",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "maria-black-nyhavn-bracelet",
+  "category": "jewellery",
+  "brand": "Maria Black",
+  "name": "Nyhavn Bracelet Silver",
+  "nameZh": "滑動珠細鏈",
+  "url": "https://www.maria-black.com/en/nyhavn-bracelet-silver",
+  "image": "maria-black-nyhavn-bracelet.jpg",
+  "specs": [
+   "纖細鏈",
+   "無級調節珠",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": false
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 55,
+   "target": null,
+   "source": {
+    "kind": "jsonld",
+    "url": "https://www.maria-black.com/en/nyhavn-bracelet-silver"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 55,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "滑動調節珠可毫米級微調貼腕鬆緊，北歐極細線條輕盈無負擔，適合多層次疊戴基礎。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "maria-black-katie-bracelet",
+  "category": "jewellery",
+  "brand": "Maria Black",
+  "name": "Katie Bracelet",
+  "nameZh": "最長 18cm 滑動珠",
+  "url": "https://www.maria-black.com/en/katie-adjustable-bracelet-silver-hp",
+  "image": "maria-black-katie-bracelet.jpg",
+  "specs": [
+   "最長 18cm",
+   "約 7.0\"",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 68,
+   "target": null,
+   "source": {
+    "kind": "jsonld",
+    "url": "https://www.maria-black.com/en/katie-adjustable-bracelet-silver-hp"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 68,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "最大長度剛好 18cm（7.0\"），拉緊時不會留下過長尾鏈，線條俐落乾淨。\n★ 170cm 精準尺碼",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "maria-black-saffi-bracelet",
+  "category": "jewellery",
+  "brand": "Maria Black",
+  "name": "Saffi Bracelet",
+  "nameZh": "修長北歐鏈節",
+  "url": "https://www.maria-black.com/en/saffi-bracelet-medium-silver-hp",
+  "image": "maria-black-saffi-bracelet.jpg",
+  "specs": [
+   "修長鏈節",
+   "銀",
+   "925 銀鍍白銠"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "polished",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": false
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 83,
+   "target": null,
+   "source": {
+    "kind": "jsonld",
+    "url": "https://www.maria-black.com/en/saffi-bracelet-medium-silver-hp"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 83,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "鏈節修長通透、反光面積小，適合搭配同色系極簡腕錶或作日常低調疊戴底層。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "maria-black-swift-bracelet-0",
+  "category": "jewellery",
+  "brand": "Maria Black",
+  "name": "Swift Bracelet 02",
+  "nameZh": "極細鏈．微型鋯石",
+  "url": "https://www.maria-black.com/en/swift-bracelet-02-silver-default",
+  "image": "maria-black-swift-bracelet-0.jpg",
+  "specs": [
+   "極細鏈",
+   "包鑲鋯石",
+   "925 純銀"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "EUR",
+   "amount": 95,
+   "target": null,
+   "source": {
+    "kind": "jsonld",
+    "url": "https://www.maria-black.com/en/swift-bracelet-02-silver-default"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 95,
+    "currency": "EUR",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "線條極纖細秀氣，間隔點綴微型包鑲光點，適合喜歡微細節光澤的斯文穿搭。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "anchor-crew-delta-anchor-sil",
+  "category": "jewellery",
+  "brand": "ANCHOR & CREW",
+  "name": "Delta Anchor Silver & Rope",
+  "nameZh": "船錨扣＋海軍藍編織繩",
+  "url": "https://www.anchorandcrew.com/navy-blue-delta-anchor-silver-and-rope-bracelet/",
+  "image": "anchor-crew-delta-anchor-sil.jpg",
+  "specs": [
+   "17cm 約 6.7\"",
+   "實心 925 銀扣",
+   "編織繩"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "GBP",
+   "amount": 150,
+   "target": null,
+   "source": {
+    "kind": "jsonld",
+    "url": "https://www.anchorandcrew.com/navy-blue-delta-anchor-silver-and-rope-bracelet/"
+   },
+   "updatedAt": "2026-12-02T17:40:05.536Z"
+  },
+  "history": [
+   {
+    "date": "2026-12-02",
+    "amount": 150,
+    "currency": "GBP",
+    "source": "auto"
+   }
+  ],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "17cm 精準貼合偏細手腕，深海軍藍編織繩襯白膚色並減少金屬量感，適合週末休閒。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "sympathy-of-soul-clip-chain",
+  "category": "jewellery",
+  "brand": "SYMPATHY OF SOUL",
+  "name": "Clip Chain Bracelet",
+  "nameZh": "クリップチェーン",
+  "url": "https://www.sympathyofsoul-style-shop.jp/view/item/000000000215",
+  "image": "sympathy-of-soul-clip-chain.jpg",
+  "specs": [
+   "Clip 鏈節",
+   "925 純銀",
+   "日本製"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "JPY",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "Clip 鏈節圓潤、打磨極貼服，反光柔和低調；適合作為多層疊戴的底層。\n※ 官網冇 structured price，改為手動更新",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "sympathy-of-soul-ball-chain",
+  "category": "jewellery",
+  "brand": "SYMPATHY OF SOUL",
+  "name": "Ball Chain Bracelet",
+  "nameZh": "ボールチェーン",
+  "url": "https://www.sympathyofsoul-style-shop.jp/view/item/000000000262",
+  "image": "sympathy-of-soul-ball-chain.jpg",
+  "specs": [
+   "極細珠鏈",
+   "925 純銀",
+   "日本製"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "JPY",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "珠鏈貼腕無硬角、反光細碎，是整套裡最「無感」的一條，適合天天戴。\n※ 官網冇 structured price，改為手動更新",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "sympathy-of-soul-twist-chain",
+  "category": "jewellery",
+  "brand": "SYMPATHY OF SOUL",
+  "name": "Twist Chain Bracelet",
+  "nameZh": "ツイストチェーン",
+  "url": "https://www.sympathyofsoul-style-shop.jp/view/item/000000000260",
+  "image": "sympathy-of-soul-twist-chain.jpg",
+  "specs": [
+   "扭繩鏈",
+   "925 純銀",
+   "日本製"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "brushed",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "JPY",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "扭繩切面把光打散，立體感強但完全不刺眼，襯霧面手鐲層次最明顯。\n※ 官網冇 structured price，改為手動更新",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "unknown-u213-norm-2mm-bangle",
+  "category": "jewellery",
+  "brand": "UNKNOWN.",
+  "name": "U213 NORM 2mm BANGLE",
+  "nameZh": "2mm 圓線手鐲",
+  "url": "https://www.unknown-jp.com/bangle",
+  "image": "unknown-u213-norm-2mm-bangle.jpg",
+  "specs": [
+   "2mm 圓線",
+   "925 純銀",
+   "全手工"
+  ],
+  "attrs": {
+   "widthMm": 2,
+   "lengthIn": null,
+   "finish": "polished",
+   "material": "925 silver"
+  },
+  "variant": null,
+  "price": {
+   "currency": "JPY",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": false,
+  "note": "完全無圖騰的圓線手鐲，反光面積小、最襯偏黃白肌；2mm 對 170cm 是安全上限內。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "unknown-u224-square-2mm-bang",
+  "category": "jewellery",
+  "brand": "UNKNOWN.",
+  "name": "U224 SQUARE 2mm BANGLE",
+  "nameZh": "2mm 方線手鐲",
+  "url": "https://www.unknown-jp.com/bangle",
+  "image": "unknown-u224-square-2mm-bang.jpg",
+  "specs": [
+   "2mm 方線",
+   "925 純銀",
+   "全手工"
+  ],
+  "attrs": {
+   "widthMm": 2,
+   "lengthIn": null,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": null,
+  "price": {
+   "currency": "JPY",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": false,
+  "note": "方線直角切面比圓線硬朗，厚度等於寬度，戴上手是乾淨的一道線。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "unknown-u214-norm-2-5mm-bang",
+  "category": "jewellery",
+  "brand": "UNKNOWN.",
+  "name": "U214 NORM 2.5mm BANGLE",
+  "nameZh": "2.5mm 圓線手鐲",
+  "url": "https://www.unknown-jp.com/bangle",
+  "image": "unknown-u214-norm-2-5mm-bang.jpg",
+  "specs": [
+   "2.5mm 圓線",
+   "925 純銀",
+   "全手工"
+  ],
+  "attrs": {
+   "widthMm": 2.5,
+   "lengthIn": null,
+   "finish": "unknown",
+   "material": "925 silver"
+  },
+  "variant": null,
+  "price": {
+   "currency": "JPY",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": false,
+  "note": "比 U213 多 0.5mm 存在感，仍屬細版；想單戴有份量、疊戴又不搶戲就選這條。",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "id": "idealism-sound-silver-chain",
+  "category": "jewellery",
+  "brand": "IDEALISM SOUND",
+  "name": "Silver Chain Bracelet No.15090",
+  "nameZh": "長橢圓鏈＋T 字扣",
+  "url": "https://its12midnight.com/products/detail/6554",
+  "image": "idealism-sound-silver-chain.jpg",
+  "specs": [
+   "925 純銀",
+   "原創 Mantel 扣",
+   "日本製"
+  ],
+  "attrs": {
+   "widthMm": null,
+   "lengthIn": 7,
+   "finish": "polished",
+   "material": "925 silver"
+  },
+  "variant": {
+   "label": "7.0\"",
+   "available": true
+  },
+  "price": {
+   "currency": "JPY",
+   "amount": null,
+   "target": null,
+   "source": {
+    "kind": "manual"
+   },
+   "updatedAt": "2026-12-03T00:00:00.000Z"
+  },
+  "history": [],
+  "status": "watching",
+  "alertEligible": true,
+  "note": "長橢圓鏈配品牌原創 T 字扣，自然拋光不過度電鍍，光澤溫潤、帶 vintage 風合。\n※ 官網冇 structured price，改為手動更新",
+  "createdAt": "2026-12-03T00:00:00.000Z",
+  "updatedAt": "2026-12-03T00:00:00.000Z"
+ }
+]
