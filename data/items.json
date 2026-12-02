@@ -83,12 +83,6 @@
   },
   "history": [
    {
-    "date": "2026-12-01",
-    "amount": 399,
-    "currency": "USD",
-    "source": "manual"
-   },
-   {
     "date": "2026-12-02",
     "amount": 319,
     "currency": "USD",
@@ -99,9 +93,7 @@
   "alertEligible": true,
   "note": "扁平切面服貼皮膚，既有男裝骨架份量又不厚重，單戴與疊戴皆宜。\n★ 黃金男裝比例",
   "createdAt": "2026-12-03T00:00:00.000Z",
-  "updatedAt": "2026-12-03T00:00:00.000Z",
-  "lastAlertAt": "2026-12-02T18:25:06.583Z",
-  "lastAlertPrice": 319
+  "updatedAt": "2026-12-03T00:00:00.000Z"
  },
  {
   "id": "tom-wood-arlo-bracelet-mediu",
