@@ -1,5 +1,8 @@
 # 想買清單（Wishlist）
 
+**Live：https://wishlist-vinceyik.vercel.app**（加到手機主畫面）
+
+
 我感興趣的東西集中在一個地方：首飾、之後的衫和電子產品。每件記住相、規格、價錢走勢；
 跌價會經 Telegram 通知。手機加到主畫面就似 app。
 
@@ -26,7 +29,13 @@ GitHub → Settings → Developer settings → **Fine-grained tokens** → Gener
 
 「設定」頁貼上 OpenCode API key（`oc_sk_...`）。只存喺你部機。
 
-### 3. Telegram 通知（一次性）
+### 3. 開啟每日自動抓價（一次性）
+
+Repo 內的 `docs/price-check.yml` 就是 workflow。GitHub 網頁：
+**Add file → Create new file** → 檔名打 `.github/workflows/prices.yml` → 貼上該檔內容 → Commit。
+（Vercel 已連接這個 repo，之後每次 push 都會自動重新部署。）
+
+### 4. Telegram 通知（一次性）
 
 1. Telegram 找 `@BotFather` → `/newbot` → 拿 **bot token**。
 2. 同你個 bot 講一句嘢，然後開
@@ -34,9 +43,10 @@ GitHub → Settings → Developer settings → **Fine-grained tokens** → Gener
 3. 去 repo → Settings → Secrets and variables → Actions，加兩個 secret：
    `TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`。
 
-### 4. 部署（Vercel）
+### 5. 部署（已完成）
 
-Vercel → Add New → Project → 選 `Vinceyik/wishlist` → Deploy（唔使環境變數）。
+已部署在 Vercel，並連接 GitHub：push 到 `main` 會自動部署。
+
 
 ## 本機開發
 
