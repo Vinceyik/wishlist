@@ -72,7 +72,7 @@
   },
   "price": {
    "currency": "USD",
-   "amount": 319,
+   "amount": 399,
    "target": null,
    "source": {
     "kind": "shopify",
@@ -83,10 +83,10 @@
   },
   "history": [
    {
-    "date": "2026-12-02",
-    "amount": 319,
+    "date": "2026-12-01",
+    "amount": 399,
     "currency": "USD",
-    "source": "auto"
+    "source": "manual"
    }
   ],
   "status": "watching",
