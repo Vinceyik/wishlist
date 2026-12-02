@@ -13,14 +13,24 @@ const CHAT = process.env.TELEGRAM_CHAT_ID;
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function telegram(text: string) {
+async function telegram(text: string): Promise<boolean> {
   if (!BOT || !CHAT) return false;
-  const res = await fetch(`https://api.telegram.org/bot${BOT}/sendMessage`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ chat_id: CHAT, text, disable_web_page_preview: true }),
-  });
-  return res.ok;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const res = await fetch(`https://api.telegram.org/bot${BOT}/sendMessage`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ chat_id: CHAT, text, disable_web_page_preview: true }),
+        signal: AbortSignal.timeout(15_000),
+      });
+      if (res.ok) return true;
+      console.log(`telegram http ${res.status}`);
+    } catch (e) {
+      console.log(`telegram attempt ${attempt + 1} failed: ${e instanceof Error ? e.message : e}`);
+    }
+    await sleep(4000 * (attempt + 1));
+  }
+  return false;
 }
 
 async function main() {
@@ -79,8 +89,10 @@ async function main() {
   writeFileSync(FILE, JSON.stringify(items, null, 1) + "\n");
 
   // at most 3 messages a day, then a summary line
-  for (const m of alerts.slice(0, 3)) await telegram(m);
+  let sent = 0;
+  for (const m of alerts.slice(0, 3)) if (await telegram(m)) sent++;
   if (alerts.length > 3) await telegram(`另外 ${alerts.length - 3} 件都跌價，開網站睇。`);
+  if (alerts.length && sent === 0) console.log("⚠ 有跌價但 Telegram 送不出");
 
   console.log(`\nchecked ${ok}, failed ${failed}, manual ${skipped}, alerts ${alerts.length}`);
   if (failed > ok) {
